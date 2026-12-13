@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kicad-pcb-design",
+  "version": "0.1.0",
+  "description": "Custom PCB design in KiCad 10 with an AI agent: the KiCAD-MCP-Server for schematic capture, layout, DRC, and fabrication output, plus steering for design standards, assembly-driven part selection (hand assembly or JLCPCB), and microcontroller selection with PlatformIO support.",
+  "author": {
+    "name": "Scott Hatfield"
+  },
+  "keywords": ["kicad", "pcb", "schematic", "footprint", "gerber", "jlcpcb", "lcsc", "mcu", "platformio", "electronics"]
+}

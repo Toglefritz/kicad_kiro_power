@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "kicad": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["${KICAD_MCP_SERVER_DIR}/dist/index.js"],
+      "env": {
+        "NODE_ENV": "production",
+        "LOG_LEVEL": "info",
+        "KICAD_AUTO_LAUNCH": "false",
+        "KICAD_MCP_TOOLBOXES": "core"
+      }
+    }
+  }
+}
